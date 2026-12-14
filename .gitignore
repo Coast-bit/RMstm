@@ -1,0 +1,22 @@
+# ---- 构建产物 ----
+build/
+cmake-build-*/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- 源码备份 / 临时文件 ----
+*.bak
+*.bak_*
+_old_*.txt
+
+# ---- 系统文件 ----
+Thumbs.db
+.DS_Store
+desktop.ini
