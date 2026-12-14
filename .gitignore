@@ -20,3 +20,9 @@ _old_*.txt
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# ---- 个人文档（本地保留，不进仓库） ----
+/docs/*.pdf
+/docs/*.docx
+/docs/rm_interview.html
+/docs/gen_*.py

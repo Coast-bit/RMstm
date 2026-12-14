@@ -164,12 +164,15 @@ cmake --preset Debug
 cmake --build build/Debug
 
 # 烧录（任意 .elf）
-D:\STM32Projects\common\flash.bat build\Debug\RMstem.elf
+tools\flash.bat  build\Debug\RMstem.elf
 ```
 
 CLion 中：打开工程目录即可加载 CMake preset，
 运行配置选 `OpenOCD Download & Run` 可直接编译 + 烧录。
 串口助手：9600 8N1，上电后可用手机蓝牙串口 App 发送指令。
+
+`tools/` 下为 Windows 辅助脚本（按需修改其中的本机路径）：
+`flash.bat` 编译 + 烧录、`开车.bat` 键盘实时遥控、`串口指令.bat` 交互式串口终端。
 
 ---
 
